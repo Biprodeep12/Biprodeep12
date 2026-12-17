@@ -2,7 +2,7 @@
 
 <img src="./assets/header.svg" width="100%" alt="Biprodeep Bose — Full-Stack Developer & DevOps Engineer" />
 
-**[Portfolio](https://www.biprodeep.me)** · **[LinkedIn](https://www.linkedin.com/in/biprodeep-bose/)** · **[Email](mailto:bipbose123@gmail.com)** · **[Instagram](https://www.instagram.com/bosebd/)**
+**[Portfolio](https://portfolio-vx-rho.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/biprodeep-bose/)** · **[Email](mailto:bipbose123@gmail.com)** · **[Instagram](https://www.instagram.com/bosebd/)**
 
 </div>
 
@@ -57,7 +57,7 @@ the intersection of precise software engineering and robust cloud infrastructure
 
 > _Work that blends strict logic with fluid design._
 
-**[STRUX](https://strux.biprodeep.me)** — _Cloud Infrastructure, Simplified_  
+**[STRUX](https://awsgrail.vercel.app/)** — _Cloud Infrastructure, Simplified_  
 A unified control layer for AWS. Launch, deploy, monitor, and automate infrastructure
 from one clean interface.  
 `Next.js` · `WebSockets` · `AWS`
@@ -109,7 +109,7 @@ SEO discoverability. `Next.js` `TypeScript` `Testing`
 
 **Open to collaborating on infrastructure tooling and ambitious frontends.**
 
-[bipbose123@gmail.com](mailto:bipbose123@gmail.com) · [biprodeep.me](https://www.biprodeep.me)
+[bipbose123@gmail.com](mailto:bipbose123@gmail.com) · [portfolio-vx-rho.vercel.app](https://portfolio-vx-rho.vercel.app/)
 
 <img src="./assets/footer.svg" width="100%" alt="" />
 
